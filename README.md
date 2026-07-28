@@ -59,9 +59,8 @@ To ensure a seamless user experience, the following event matrix was implemented
 
 ## Contact Details
 
-> **Leslye Hernández Jiménez**
+> **Andres Mendoza**
 > *IT & Communications Engineering*
 >
-> **LinkedIn**: [View Profile](https://www.linkedin.com/in/leslye-hernandez-jimenez)
-> **Email**: [hdezj.leslye@gmail.com](mailto:hdezj.leslye@gmail.com)
+> **Email**: [andresm09872@gmail.com](mailto:andresm09872@gmail.com)
 
