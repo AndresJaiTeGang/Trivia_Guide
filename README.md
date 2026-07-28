@@ -51,7 +51,7 @@ To ensure a seamless user experience, the following event matrix was implemented
 ## How to Run
 
 1. Clone the repository to your local machine using:
-   `git clone https://github.com/HJLeslye/Trivia-Guide.git`
+   `git clone (https://github.com/AndresJaiTeGang/Trivia_Guide.git)`
 2. Navigate to the project directory.
 3. Open the `index.html` file directly in any modern web browser. No local server or dependencies are required for execution.
 
